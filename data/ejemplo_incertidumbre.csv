@@ -1,0 +1,5 @@
+fuente,valor,distribucion,sensibilidad
+Repetibilidad,0.30,normal,1.0
+Calibracion (k=2),0.20,normal_k2,1.0
+Material volumetrico,0.10,rectangular,1.0
+Pureza estandar,0.05,rectangular,1.0
