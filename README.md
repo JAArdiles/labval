@@ -1,5 +1,6 @@
 # 🧪 ValidaLab — Analytical Method Validation Toolkit
 > 🔗 **Demo en vivo:** https://validalab.streamlit.app — pruébala con los datos de ejemplo, sin instalar nada.
+
 A small, focused web app that automates the statistics behind **analytical
 method validation** in testing laboratories: selectivity, linearity & range,
 LOD/LOQ, accuracy/bias, precision, robustness, measurement uncertainty and QC
