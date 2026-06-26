@@ -163,6 +163,7 @@ clause 7.2.2 plus uncertainty (7.6):
 - [x] Single-file Excel workbook input (one sheet per module)
 - [x] PDF validation report tying results to validation records (7.5 / 7.8)
 - [x] Deploy to Streamlit Community Cloud for a live demo link
+
 Next:
 
 - [ ] Sample LIMS dataset analysis module (EDA, data integrity — 7.11)
